@@ -1,1 +1,1 @@
-{{ _copier_answers|to_nice_yaml -}}
+{{ _copier_answers | combine({'_src_path': _copier_answers._src_path | regex_replace('^gh:', 'https://github.com/')}) | to_nice_yaml -}}
